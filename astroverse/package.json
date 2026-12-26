@@ -1,0 +1,28 @@
+{
+  "name": "astroverse",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node tests/smoke.cjs",
+    "build": "vite build && node -e \"require('fs').copyFileSync('dist/index.html','../index.html')\"",
+    "dev": "vite",
+    "format": "prettier --write src/*.js src/*.jsx src/*.css src/index.html tests/*.cjs vite.config.js"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "iztro": "^2.7.1",
+    "lucide-react": "^1.96.0",
+    "lunar-javascript": "^1.7.9",
+    "qimen-dunjia": "^3.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
